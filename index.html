@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Srijan Singh Thakur - Fitness Coach</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Open+Sans:wght@400;600&display=swap');
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #0f172a; /* Slate 900 */
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #f97316, #fbbf24);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Print specific styles to ensure background colors render and layout stays intact */
+        @media print {
+            body {
+                background-color: white;
+                color: black;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .no-print {
+                display: none;
+            }
+            .bg-slate-900 {
+                background-color: #0f172a !important;
+                color: white !important;
+            }
+            .bg-slate-800 {
+                background-color: #1e293b !important;
+                color: white !important;
+            }
+            .text-orange-500 {
+                color: #f97316 !important;
+            }
+            a {
+                text-decoration: none;
+                color: inherit;
+            }
+        }
+    </style>
+</head>
+<body class="text-slate-200 min-h-screen flex justify-center py-8 px-4">
+
+    <!-- Main Container -->
+    <div class="max-w-[800px] w-full bg-slate-900 shadow-2xl overflow-hidden border border-slate-800 relative">
+        
+        <!-- Decorative Top Border -->
+        <div class="h-2 w-full bg-gradient-to-r from-orange-600 via-orange-500 to-yellow-500"></div>
+
+        <!-- Header Section -->
+        <header class="p-8 text-center bg-slate-900 relative overflow-hidden">
+            <!-- Background faint text -->
+            <div class="absolute top-0 left-0 w-full h-full flex justify-center items-center opacity-5 pointer-events-none select-none">
+                <span class="text-[150px] font-black uppercase tracking-tighter">Fitness</span>
+            </div>
+
+            <div class="relative z-10">
+                <div class="w-32 h-32 mx-auto bg-gradient-to-br from-orange-500 to-yellow-500 rounded-full flex items-center justify-center mb-6 shadow-lg shadow-orange-500/20">
+                    <i class="fas fa-dumbbell text-slate-900 text-5xl"></i>
+                </div>
+                
+                <h1 class="text-4xl md:text-5xl font-extrabold text-white mb-2 tracking-tight uppercase">Srijan Singh Thakur</h1>
+                <p class="text-orange-400 font-bold text-lg md:text-xl tracking-wide uppercase mb-4">Your Fitness. Your Journey. Your Transformation.</p>
+                
+                <div class="flex flex-wrap justify-center gap-4 text-sm font-semibold text-slate-400">
+                    <span class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Certified Trainer</span>
+                    <span class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> 8+ Years Experience</span>
+                    <span class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> National PowerLifter</span>
+                    <span class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Boxer </span>
+                    <span class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Rehab Specialist</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content Grid -->
+        <div class="p-6 md:p-8 grid md:grid-cols-2 gap-8">
+
+            <!-- Left Column -->
+            <div class="space-y-8">
+                
+                <!-- About Me -->
+                <section>
+                    <h3 class="text-2xl font-bold text-white mb-4 border-l-4 border-orange-500 pl-3">About Me</h3>
+                    <p class="text-slate-300 leading-relaxed text-sm text-justify">
+                        I am a dedicated Fitness & Transformation Coach focused on helping people achieve long-term, sustainable results. My training methods are science-based, practical, and completely personalised to suit each individual’s goals and lifestyle. My goal is simple — to help you become stronger, fitter, healthier, and more confident.
+                    </p>
+                </section>
+
+                <!-- Experience -->
+                <section>
+                    <h3 class="text-2xl font-bold text-white mb-4 border-l-4 border-orange-500 pl-3">Experience</h3>
+                    <div class="bg-slate-800 p-4 rounded-lg border border-slate-700">
+                        <p class="font-bold text-white mb-2">Dedicated Personal Trainer with 8+ Years of Experience.</p>
+                        <ul class="space-y-2 text-sm text-slate-300">
+                            <li class="flex items-start">
+                                <i class="fas fa-star text-yellow-500 mt-1 mr-2"></i>
+                                <span>Trained high-profile clients including <strong class="text-white">IPS, IAS & MLA officials</strong>.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-user-injured text-blue-400 mt-1 mr-2"></i>
+                                <span>Expertise in handling special populations and injury rehabilitation.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Qualifications -->
+                <section>
+                    <h3 class="text-2xl font-bold text-white mb-4 border-l-4 border-orange-500 pl-3">Qualifications</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center bg-slate-800 p-3 rounded-md border-l-2 border-green-500">
+                            <i class="fas fa-certificate text-green-500 mr-3"></i> Certified Fitness Trainer
+                        </li>
+                        <li class="flex items-center bg-slate-800 p-3 rounded-md border-l-2 border-green-500">
+                            <i class="fas fa-heartbeat text-red-500 mr-3"></i> CPR and First Aid Certified
+                        </li>
+                        <li class="flex items-center bg-slate-800 p-3 rounded-md border-l-2 border-green-500">
+                            <i class="fas fa-apple-alt text-green-400 mr-3"></i> Nutrition & Habit Coaching
+                        </li>
+                    </ul>
+                </section>
+
+            </div>
+
+            <!-- Right Column -->
+            <div class="space-y-8">
+
+                <!-- Specialisations -->
+                <section>
+                    <h3 class="text-2xl font-bold text-white mb-4 border-l-4 border-orange-500 pl-3">Specialisations</h3>
+                    <div class="grid grid-cols-1 gap-3">
+                        <div class="flex items-center text-slate-300">
+                            <i class="fas fa-fire-alt text-orange-500 w-6"></i> Weight Loss & Fat Loss
+                        </div>
+                        <div class="flex items-center text-slate-300">
+                            <i class="fas fa-dumbbell text-orange-500 w-6"></i> Muscle Gain & Strength
+                        </div>
+                        <div class="flex items-center text-slate-300">
+                            <i class="fas fa-running text-orange-500 w-6"></i> Functional & Athletic Training
+                        </div>
+                        <div class="flex items-center text-slate-300">
+                            <i class="fas fa-child text-orange-500 w-6"></i> Posture Correction & Mobility
+                        </div>
+                        <div class="flex items-center text-slate-300">
+                            <i class="fas fa-home text-orange-500 w-6"></i> Home Workout & Beginner Training
+                        </div>
+                        <div class="flex items-center text-slate-300">
+                            <i class="fas fa-leaf text-orange-500 w-6"></i> Sustainable Nutrition Guidance
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Services Offered -->
+                <section>
+                    <h3 class="text-2xl font-bold text-white mb-4 border-l-4 border-orange-500 pl-3">Services Offered</h3>
+                    <div class="grid grid-cols-2 gap-3 text-sm">
+                        <div class="bg-slate-800 p-3 rounded text-center border border-slate-700 hover:border-orange-500 transition-colors">
+                            <i class="fas fa-chalkboard-teacher text-2xl text-orange-400 mb-2"></i>
+                            <div class="font-semibold">Personal Training</div>
+                            <div class="text-xs text-slate-400">(Online/Offline)</div>
+                        </div>
+                        <div class="bg-slate-800 p-3 rounded text-center border border-slate-700 hover:border-orange-500 transition-colors">
+                            <i class="fas fa-calendar-alt text-2xl text-orange-400 mb-2"></i>
+                            <div class="font-semibold">Transformations</div>
+                            <div class="text-xs text-slate-400">4, 8, 12 Weeks</div>
+                        </div>
+                        <div class="bg-slate-800 p-3 rounded text-center border border-slate-700 hover:border-orange-500 transition-colors">
+                            <i class="fas fa-utensils text-2xl text-orange-400 mb-2"></i>
+                            <div class="font-semibold">Diet Plans</div>
+                            <div class="text-xs text-slate-400">Custom Guidance</div>
+                        </div>
+                        <div class="bg-slate-800 p-3 rounded text-center border border-slate-700 hover:border-orange-500 transition-colors">
+                            <i class="fas fa-video text-2xl text-orange-400 mb-2"></i>
+                            <div class="font-semibold">Video Analysis</div>
+                            <div class="text-xs text-slate-400">Form Correction</div>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Training Approach -->
+                <section>
+                    <h3 class="text-2xl font-bold text-white mb-4 border-l-4 border-orange-500 pl-3">My Approach</h3>
+                    <ul class="text-sm text-slate-300 space-y-2">
+                        <li><i class="fas fa-check text-orange-500 mr-2"></i> Science-based workout programming</li>
+                        <li><i class="fas fa-check text-orange-500 mr-2"></i> Focus on perfect form & injury-free training</li>
+                        <li><i class="fas fa-check text-orange-500 mr-2"></i> Easy, practical nutrition habits</li>
+                        <li><i class="fas fa-check text-orange-500 mr-2"></i> Weekly progress tracking</li>
+                    </ul>
+                </section>
+
+            </div>
+        </div>
+
+        <!-- Footer / Contact -->
+        <footer class="bg-orange-600 text-white p-8 text-center mt-4">
+            <h2 class="text-2xl font-bold mb-6 uppercase">Start Your Transformation Today</h2>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center gap-6">
+                <a href="tel:9179118119" class="flex items-center bg-white text-orange-600 px-6 py-3 rounded-full font-bold hover:bg-slate-100 transition shadow-lg">
+                    <i class="fas fa-phone-alt mr-2"></i> +91 9179118119
+                </a>
+                
+                <a href="https://instagram.com/srijanthakur_1282" target="_blank" class="flex items-center bg-slate-900 text-white px-6 py-3 rounded-full font-bold hover:bg-slate-800 transition shadow-lg">
+                    <i class="fab fa-instagram mr-2"></i> @srijanthakur_1282
+                </a>
+            </div>
+            
+            <div class="mt-6 text-sm opacity-90">
+                <i class="fas fa-envelope mr-2"></i> ayushrajput552@gmail.com
+            </div>
+        </footer>
+    </div>
+
+    <!-- Print Button (Visible only on screen) -->
+    <div class="fixed bottom-6 right-6 no-print">
+        <button onclick="window.print()" class="bg-white text-slate-900 p-4 rounded-full shadow-xl hover:bg-slate-200 transition-all font-bold flex items-center gap-2">
+            <i class="fas fa-print"></i> Save as PDF / Print
+        </button>
+    </div>
+
+</body>
+</html>
